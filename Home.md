@@ -1,3 +1,7 @@
 Welcome to the esp8266-termosensor wiki!
 
-[How to build firmware?](firmware-build)
+[Как собрать прошивку?](firmware-build)
+
+[Как залить прошивку?](firmware-upload)
+
+[Как настроить модуль?](module-setup)
